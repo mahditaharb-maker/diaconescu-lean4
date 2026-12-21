@@ -1,0 +1,21 @@
+{
+  "title": "Axiom of Choice and Complementation: A Depth-Stratified Formalization of Diaconescu's Theorem in Lean 4",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 formalization and kernel axiom dependency audit of Radu Diaconescu's 1975 theorem (Axiom of Choice and Complementation, Proc. Amer. Math. Soc. 51, 176-178).",
+  "creators": [
+    {
+      "name": "Brahimi, Mahdi Tahar",
+      "affiliation": "University of Mohamed Boudiaf of M'sila, Algeria"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "Elementary Topos",
+    "Axiom of Choice",
+    "Diaconescu's Theorem",
+    "Boolean Topos"
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open"
+}
